@@ -16,7 +16,8 @@ export default function Card({ rubrik, children }: CardProps) {
   void children;
   return (
     <section className={styles.card}>
-      {rubrik && <h2>{rubrik}</h2>};{children}
+      {rubrik && <h2>{rubrik}</h2>}
+      {children}
     </section>
   );
 }
